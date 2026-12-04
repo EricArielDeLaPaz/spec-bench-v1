@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code (`.vscode/settings.json`) | Use relative paths (`./...`) | Run the Git Save & Push snippet at the end of today (and stop Codespace if using one).
+
 # HTML/CSS Day 2 — Flexbox Studio Bars & Foundation Components
 
 > **Track:** Week 1 | Day 02 of 36  
@@ -59,12 +61,20 @@ Translate Figma Auto Layout fluency directly into CSS Flexbox and hand-code the 
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(v1): style top QA bar, telemetry HUD, and foundation components with Flexbox"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

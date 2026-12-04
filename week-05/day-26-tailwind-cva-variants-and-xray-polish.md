@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Keep `base: '/spec-bench/'` in `vite.config.ts` | Run `npm run typecheck` + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # Tailwind Variants Day 2 — Component Variant APIs (`cva` + `tailwind-merge`), Foundations & X-Ray Polish
 
 > **Track:** Week 5 | Day 26 of 36  
@@ -59,12 +61,20 @@ Upgrade your 4 Foundation components (`Button`, `Input`, `Badge`, `Switch`) with
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(ui): adopt cva + tailwind-merge variant APIs and build accessible X-Ray overlay"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

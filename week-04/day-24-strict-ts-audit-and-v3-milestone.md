@@ -1,3 +1,5 @@
+> **REMINDER (End of Week 4 — Strict TS V3!):** Keep AI OFF | Push + tag `v3-react-ts` to GitHub, then tell Gemini you completed **Week 4** before starting Tailwind v4, Base UI & Storybook!
+
 # TypeScript Ship Day 6 — Strict Type Audit (Zero `any`), Strict Flags & V3 Checkpoint
 
 > **Track:** Week 4 | Day 24 of 36  
@@ -52,12 +54,22 @@ Harden `tsconfig.json` by removing `allowJs`, enabling unused-variable checks, a
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Verify strict TypeScript & build before saving
+npm run typecheck && npm run build
+
+# 2. Check what changed today
+git status
+
+# 3. Stage, commit, tag V3 milestone, and push to GitHub
 git add .
 git commit -m "chore(ts): enforce strict tsconfig flags, remove all any types, and tag V3 milestone"
+git tag v3-react-ts
+git push origin main --tags
 ```
+*(If using Codespaces, stop your Codespace right after pushing. Then message Gemini that you completed Week 4!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

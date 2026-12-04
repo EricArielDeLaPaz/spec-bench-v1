@@ -1,3 +1,5 @@
+> **REMINDER (End of Week 3 — React V2!):** Keep AI OFF | Keep `base: '/spec-bench/'` | Push to GitHub at the end of today, then tell Gemini you completed **Week 3** before starting TypeScript!
+
 # React Day 6 — `useRef` Focus Management, Accessibility Capstone & Ship React V2
 
 > **Track:** Week 3 | Day 18 of 36  
@@ -56,12 +58,20 @@ Master `useRef` for imperative DOM focus management (the #1 bridge between React
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(v2): complete React Dialog/Switch/Tabs demos with useRef focus management"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours. Then message Gemini that you completed Week 3!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code (`.vscode/settings.json`) | Use relative paths (`./...`) | Run the Git Save & Push snippet at the end of today (and stop Codespace if using one).
+
 # Modern JS Day 6 — React-Ready Modern JS Syntax & ES Modules Refactor
 
 > **Track:** Week 2 | Day 09 of 36  
@@ -60,12 +62,20 @@ Learn the exact modern ES6+ syntax from Scrimba's paid Advanced JS syllabus for 
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "refactor(v1): modularize JS with ES modules, destructuring, spread, and optional chaining"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

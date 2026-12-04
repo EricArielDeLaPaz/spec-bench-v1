@@ -1,3 +1,5 @@
+> **REMINDER (End of Week 2 — V1 Ship!):** Keep AI OFF | Push & enable GitHub Pages on `spec-bench-v1`, then tell Gemini you completed **Week 2** before starting the fresh `spec-bench` React repo!
+
 # Vanilla V1 Ship Day 9 — Keyboard-Only QA Pass & Ship Spec Bench V1 to GitHub Pages
 
 > **Track:** Week 2 | Day 12 of 36  
@@ -25,7 +27,7 @@ Ship your first 100% hand-coded, AI-free web app live to the internet and verify
 - Mouse-free end-to-end testing: navigate the entire Spec Bench app using only `Tab`, `Shift+Tab`, `Enter`, `Space`, Arrow keys, and `Escape`.
 
 ### What to Skip or Skim
-- Skip custom domain setup for V1—save your clean production URL for the final React + TypeScript Vercel deploy in Week 6.
+- Skip custom domain setup for V1—save your clean production URL for the final React + TypeScript production deploy at `ericarieldelapaz.tech/spec-bench` in Week 6.
 
 ---
 
@@ -54,12 +56,20 @@ Ship your first 100% hand-coded, AI-free web app live to the internet and verify
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "chore(v1): finalize keyboard QA, README, and ship Spec Bench V1 to GitHub Pages"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours. Then message Gemini that you completed Week 2!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

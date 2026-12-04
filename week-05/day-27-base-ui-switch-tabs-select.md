@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Keep `base: '/spec-bench/'` in `vite.config.ts` | Run `npm run typecheck` + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # Base UI Day 3 — Headless Primitives with `@base-ui/react`: Switch, Tabs & Select
 
 > **Track:** Week 5 | Day 27 of 36  
@@ -59,12 +61,20 @@ Install `@base-ui/react` and build 3 accessible, token-styled headless component
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(ui): build Base UI Switch, Tabs, and Select with Tailwind tokens and anti-pattern comparisons"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

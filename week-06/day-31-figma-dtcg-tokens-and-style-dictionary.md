@@ -1,3 +1,5 @@
+> **REMINDER (Start of Week 6 — Pipeline & CI/CD):** Keep AI OFF | Targeting live URL `ericarieldelapaz.tech/spec-bench` | Run checks + Git Save & Push at the end of today.
+
 # Token Pipeline Day 1 — Figma W3C DTCG JSON -> Style Dictionary Automated Token Build
 
 > **Track:** Week 6 | Day 31 of 36  
@@ -59,12 +61,20 @@ Close the loop from Figma to code by establishing a real W3C Design Tokens (DTCG
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(tokens): add Figma W3C DTCG token JSON and Style Dictionary CSS build pipeline"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

@@ -1,3 +1,5 @@
+> **REMINDER (End of Week 1):** Keep AI OFF in VS Code | Use relative paths (`./...`) | Push to GitHub at the end of today, then tell Gemini you completed **Week 1** for your Week 2 check-in!
+
 # JavaScript Day 3 — addEventListener, Dynamic Table Rendering & localStorage Persistence
 
 > **Track:** Week 1 | Day 06 of 36  
@@ -57,12 +59,20 @@ Replace manual HTML duplication with dynamic DOM rendering using template litera
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(v1): dynamically render token map/APG tables, wire tabs, and persist prefs in localStorage"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours. Then message Gemini that you completed Week 1!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

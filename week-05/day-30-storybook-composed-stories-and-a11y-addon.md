@@ -1,3 +1,5 @@
+> **REMINDER (End of Week 5 — Storybook & A11y!):** Keep AI OFF | Verify 0 a11y violations in Storybook, push to GitHub, then tell Gemini you completed **Week 5** before Week 6 (Tokens, Motion & CI/CD)!
+
 # Storybook A11y Day 6 — Composed Base UI Stories, Interactive `play` Functions & A11y Addon
 
 > **Track:** Week 5 | Day 30 of 36  
@@ -58,12 +60,20 @@ Document your 4 complex Base UI components (`Tabs`, `Select`, `Dialog`, `Drawer`
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(storybook): add Base UI stories, keyboard play tests, and verify zero a11y violations"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours. Then message Gemini that you completed Week 5!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

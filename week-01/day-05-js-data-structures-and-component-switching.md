@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code (`.vscode/settings.json`) | Use relative paths (`./...`) | Run the Git Save & Push snippet at the end of today (and stop Codespace if using one).
+
 # JavaScript Day 2 — Arrays, Objects & Data-Driven Component Spec Switching
 
 > **Track:** Week 1 | Day 05 of 36  
@@ -57,12 +59,20 @@ Model all 8 Spec Bench components as structured JavaScript objects and arrays, a
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(v1): model 8 component specs in JS data and wire sidebar + mode switching"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

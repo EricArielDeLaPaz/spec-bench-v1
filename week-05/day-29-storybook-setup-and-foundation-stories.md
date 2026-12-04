@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Keep `base: '/spec-bench/'` in `vite.config.ts` | Run `npm run typecheck` + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # Storybook Day 5 — Storybook Setup, Theme Toolbar Decorator & Foundation Stories in TS
 
 > **Track:** Week 5 | Day 29 of 36  
@@ -58,12 +60,20 @@ Install Storybook in `spec-bench`, wire a global Light/Dark + Accent toolbar swi
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(storybook): configure Storybook with theme decorator and typed Foundation stories"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

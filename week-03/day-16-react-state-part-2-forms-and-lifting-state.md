@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Keep `base: '/spec-bench/'` in `vite.config.js` | Run the Git Save & Push snippet at the end of today (and stop Codespace if using one).
+
 # React Day 4 — React State (Part 2): Controlled Inputs, Conditional Rendering & Handoff Tabs
 
 > **Track:** Week 3 | Day 16 of 36  
@@ -57,12 +59,20 @@ Complete Scrimba's React State section—master controlled inputs, conditional r
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "feat(v2): build controlled Handoff tabs, Props Playground, accessible Input, and copy toast"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

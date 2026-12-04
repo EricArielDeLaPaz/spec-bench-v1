@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Targeting `ericarieldelapaz.tech/spec-bench` | Run tests/checks + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # CI/CD Day 4 — Continuous Integration Pipeline with GitHub Actions
 
 > **Track:** Week 6 | Day 34 of 36  
@@ -26,7 +28,7 @@ Automate your entire quality gate in the cloud—writing a GitHub Actions CI wor
 - Practicing a real Pull Request workflow: create a feature branch, open a PR on GitHub, watch the green checks pass, then merge.
 
 ### What to Skip or Skim
-- Skip Dockerfiles, Kubernetes manifests, and AWS Terraform—GitHub Actions + Vercel is the exact modern CI/CD stack for frontend/UX engineering teams.
+- Skip Dockerfiles, Kubernetes manifests, and AWS Terraform—GitHub Actions + GitHub Pages (or Vercel) is the exact modern CI/CD stack for frontend/UX engineering teams.
 
 ---
 
@@ -53,12 +55,20 @@ Automate your entire quality gate in the cloud—writing a GitHub Actions CI wor
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "ci(actions): add GitHub Actions quality gate for tokens, typecheck, a11y tests, and builds"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

@@ -1,3 +1,5 @@
+> **REMINDER (Day 1 Setup):** Turn OFF AI in VS Code (`.vscode/settings.json`), use relative paths (`./styles/...`) so GitHub Pages works cleanly, push to `spec-bench-v1` at the end of today, and stop your Codespace (if using one) after pushing.
+
 # HTML/CSS Day 1 — Semantic Studio Shell & Root Design Tokens
 
 > **Track:** Week 1 | Day 01 of 36  
@@ -40,7 +42,7 @@ Eliminate blank-file paralysis by scaffolding Spec Bench V1 from scratch using s
 
 ### Engineering & UX Requirements
 - [ ] Initialize a local Git repo inside a fresh `spec-bench-v1` folder (`git init`) and open it in VS Code with AI code completion disabled.
-- [ ] Create `index.html` using `!` + `Tab`, set `<title>Spec Bench — Component & Accessibility Workbench</title>`, and link `styles/tokens.css` and `styles/base.css`.
+- [ ] Create `index.html` using `!` + `Tab`, set `<title>Spec Bench — Component & Accessibility Workbench</title>`, and link `./styles/tokens.css` and `./styles/base.css` (always use `./` relative paths, never leading `/`).
 - [ ] Build the semantic HTML skeleton for all 5 Spec Bench zones: Top QA Bar (`<header>`), Left Component Rail (`<aside>` with `<nav aria-label='Components'>`), Interactive Stage (`<section aria-labelledby='component-title'>`), Live Telemetry HUD (`<section aria-label='Keyboard and ARIA Telemetry'>`), and 4-Tab Handoff Panel (`<section aria-label='Handoff Specification'>`).
 - [ ] Populate the Left Rail with two semantic groups (`FOUNDATIONS`: Button, Input, Badge, Switch; `COMPOSED (BASE UI)`: Tabs, Select, Dialog, Drawer) using real `<button type='button'>` elements inside `<ul>`/`<li>` lists—never clickable `<div>`s.
 - [ ] Create `styles/tokens.css` defining your `:root` light-mode tokens: surface palette (`--bg-canvas`, `--bg-surface`, `--bg-subtle`, `--bg-hud`), text palette (`--text-primary`, `--text-secondary`, `--text-inverse`), border & gold accent (`--border-subtle`, `--accent-gold`, `--ring-focus`), 4px spacing scale (`--space-1` through `--space-8`), radii, and font stacks.
@@ -60,12 +62,29 @@ Eliminate blank-file paralysis by scaffolding Spec Bench V1 from scratch using s
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
+> Create an empty public repo named `spec-bench-v1` on GitHub first (unchecked README / .gitignore / License).
+
+**Option A — Local VS Code (First-Time Repo Setup):**
 ```bash
+git init
+git branch -M main
+git status
 git add .
 git commit -m "feat(v1): scaffold semantic HTML studio shell and root CSS design tokens"
+git remote add origin https://github.com/EricArielDeLaPaz/spec-bench-v1.git
+git push -u origin main
 ```
+
+**Option B — GitHub Codespace (Already Linked to `spec-bench-v1`):**
+```bash
+git status
+git add .
+git commit -m "feat(v1): scaffold semantic HTML studio shell and root CSS design tokens"
+git push
+```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

@@ -1,3 +1,5 @@
+> **REMINDER (Start of Week 4 — TypeScript):** Stay in the same `spec-bench` repo (upgrade in place) | Keep AI OFF in VS Code | Run `npm run typecheck` + Git Save & Push at the end of today.
+
 # TypeScript Day 1 — TypeScript Setup, Interfaces, Literal Types & Spec Schema
 
 > **Track:** Week 4 | Day 19 of 36  
@@ -55,12 +57,20 @@ Upgrade `spec-bench` in place to strict TypeScript and model your entire Design 
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "chore(ts): configure strict TypeScript and define core Spec Bench domain types"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

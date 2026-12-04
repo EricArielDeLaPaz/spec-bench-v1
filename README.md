@@ -1,13 +1,17 @@
 # Spec Bench — 6-Week UX Engineer Curriculum & Daily Build Specs
 
-A 36-day (4 hrs/day, Mon–Sat, Sundays off) hands-on curriculum that takes you from blank-file HTML/CSS to shipping **Spec Bench** — a Figma-to-Code Component Spec & Accessibility Handoff Workbench powered by React, TypeScript, Tailwind CSS v4, `@base-ui/react`, Storybook, Style Dictionary (W3C DTCG), Motion, Vitest/axe-core, GitHub Actions CI, and Vercel CD.
+A 36-day (4 hrs/day, Mon–Sat, Sundays off) hands-on curriculum that takes you from blank-file HTML/CSS to shipping **Spec Bench** — a Figma-to-Code Component Spec & Accessibility Handoff Workbench powered by React, TypeScript, Tailwind CSS v4, `@base-ui/react`, Storybook, Style Dictionary (W3C DTCG), Motion, Vitest/axe-core, GitHub Actions CI, and GitHub Pages CD (`ericarieldelapaz.tech/spec-bench`).
 
-## How to Use This Folder
+> **REMINDER:** Turn OFF AI in VS Code (`.vscode/settings.json`), push to GitHub at the end of every day (and stop your Codespace if using one), and check in with Gemini after completing each week!
 
-1. Unzip `spec-bench-curriculum/` right next to your code workspace (or open it in a second VS Code window).
-2. Each day, open that day's `.md` spec file and check off boxes directly in VS Code as you finish your Study Block and Build Block.
-3. Keep AI autocomplete and inline code generation turned **OFF** during Build Blocks. Use MDN, `javascript.info`, `react.dev`, `base-ui.com`, and Chrome DevTools breakpoints first.
-4. **Build Evolution:** Build V1 cleanly in `spec-bench-v1/` (Weeks 1–2), start fresh in `spec-bench/` with Vite + React (Week 3), and upgrade `spec-bench/` in place through TypeScript (Week 4), Tailwind/Base UI/Storybook (Week 5), and Tokens/Motion/Testing/CI/CD (Week 6).
+## Weekly Check-In & Workflow Rules
+
+1. **Unzip & Open:** Keep `spec-bench-curriculum/` outside your code repos (e.g., as a sibling folder) so study checklists don't clutter GitHub.
+2. **Disable AI Per Workspace:** Add `.vscode/settings.json` with `chat.disableAIFeatures: true` and `editor.inlineSuggest.enabled: false` inside both `spec-bench-v1/` and `spec-bench/`.
+3. **Local VS Code vs. GitHub Codespaces:** Either works! If you use **Codespaces**, use a **2-core machine**, only open it for your ~2-hour Build Block, **still run `git add .` / `git commit` / `git push` every day**, and **Stop Codespace** right after pushing so you stay comfortably under the free 180 core-hours/month student allowance.
+4. **Custom Domain Subpath (`ericarieldelapaz.tech/spec-bench`):** Always use relative paths (`./styles/...`, `./storybook/index.html`) in V1 & V2, and set `base: '/spec-bench/'` in `vite.config.js` / `vite.config.ts` starting Week 3.
+5. **End-of-Week Check-In:** Every Saturday (Days 6, 12, 18, 24, 30, 36), push your code and message Gemini that you completed that week for a review and next-week prep.
+
 
 ## Master 36-Day Index
 
@@ -47,5 +51,5 @@ A 36-day (4 hrs/day, Mon–Sat, Sundays off) hands-on curriculum that takes you 
 | **Motion Day 2** | Micro-Interactions with `motion/react` & `prefers-reduced-motion` | `spec-bench-curriculum/week-06/day-32-motion-and-reduced-motion-craft.md` |
 | **Testing Day 3** | Automated Browser Component & WCAG Tests (`@storybook/addon-vitest`) | `spec-bench-curriculum/week-06/day-33-vitest-automated-storybook-a11y-tests.md` |
 | **CI/CD Day 4** | Continuous Integration Pipeline with GitHub Actions | `spec-bench-curriculum/week-06/day-34-github-actions-ci-pipeline.md` |
-| **CI/CD Deploy Day 5** | Continuous Deployment: Live Spec Bench + Live Storybook on Vercel | `spec-bench-curriculum/week-06/day-35-cd-vercel-and-storybook-deploy.md` |
+| **CI/CD Deploy Day 5** | Continuous Deployment: Live Spec Bench + Storybook at `ericarieldelapaz.tech/spec-bench` | `spec-bench-curriculum/week-06/day-35-cd-github-pages-and-storybook-deploy.md` |
 | **Final QA & Docs Day 6** | Final Design Engineer Audit, Architecture README & Phase 2 / Portfolio Prep | `spec-bench-curriculum/week-06/day-36-final-qa-architecture-docs-and-launch-prep.md` |

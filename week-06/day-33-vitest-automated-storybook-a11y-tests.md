@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Targeting `ericarieldelapaz.tech/spec-bench` | Run tests/checks + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # Testing Day 3 — Automated Browser Component & WCAG Tests (`@storybook/addon-vitest`)
 
 > **Track:** Week 6 | Day 33 of 36  
@@ -56,12 +58,20 @@ Turn your Storybook stories and `play` functions into a real automated browser t
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "test(vitest): configure Storybook Vitest browser/a11y test suite and exportSpec unit tests"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

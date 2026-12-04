@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Upgrade `spec-bench` in place | Run `npm run typecheck` + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # TypeScript in React Day 3 — Typing React Props, State & Events across the Studio Shell
 
 > **Track:** Week 4 | Day 21 of 36  
@@ -59,12 +61,20 @@ Complete Scrimba's TypeScript-in-React module and migrate your Studio Shell (`Ap
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "refactor(ts): migrate studio shell and handoff panel components to strict TSX"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

@@ -1,3 +1,5 @@
+> **REMINDER:** Keep AI OFF in VS Code | Upgrade `spec-bench` in place | Run `npm run typecheck` + Git Save & Push at the end of today (and stop Codespace if using one).
+
 # TypeScript Day 2 — Type Narrowing, Utility Types, Generics & Typed Data/Hooks
 
 > **Track:** Week 4 | Day 20 of 36  
@@ -56,12 +58,20 @@ Master type narrowing, utility types (`Partial`, `Pick`, `Omit`, `Record`), and 
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "refactor(ts): migrate specs data, markdown exporter, and custom hooks to strict TypeScript"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

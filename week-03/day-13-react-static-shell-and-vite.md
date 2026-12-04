@@ -1,3 +1,5 @@
+> **REMINDER (New Repo `spec-bench`):** Copy `.vscode/settings.json` (AI OFF), set `base: '/spec-bench/'` in `vite.config.js` for `ericarieldelapaz.tech/spec-bench`, and push to your new `spec-bench` GitHub repo today.
+
 # React Day 1 — Vite Scaffold, JSX & Composable Studio Shell
 
 > **Track:** Week 3 | Day 13 of 36  
@@ -33,6 +35,7 @@ Transition from raw HTML files to modern component architecture—scaffold your 
 
 ### Files to Create / Update
 - `spec-bench/ (new Vite + React repo)`
+- `spec-bench/vite.config.js`
 - `spec-bench/src/App.jsx`
 - `spec-bench/src/components/layout/TopQaBar.jsx`
 - `spec-bench/src/components/layout/ComponentSidebar.jsx`
@@ -40,10 +43,24 @@ Transition from raw HTML files to modern component architecture—scaffold your 
 - `spec-bench/src/styles/tokens.css`
 
 ### Engineering & UX Requirements
-- [ ] Run `npm create vite@latest spec-bench -- --template react` in your workspace, install dependencies (`npm install`), verify `npm run dev`, and initialize Git.
+- [ ] Run `npm create vite@latest spec-bench -- --template react` in your workspace, install dependencies (`npm install`), copy `.vscode/settings.json` (AI OFF), add `base: '/spec-bench/'` in `vite.config.js` (for `ericarieldelapaz.tech/spec-bench`), and verify `npm run dev`.
 - [ ] Copy your proven `tokens.css`, `base.css`, and `layout.css` from V1 into `spec-bench/src/styles/` and import them in `src/main.jsx` (keep your visual craft, rebuild the structure cleanly in React).
 - [ ] Create composable static components: `TopQaBar.jsx`, `ComponentSidebar.jsx`, `InteractiveStage.jsx`, `TelemetryHud.jsx`, and `HandoffPanel.jsx`.
 - [ ] Assemble all 5 components inside `src/App.jsx` using semantic landmarks (`<header>`, `<aside>`, `<main>`), keeping the skip-to-stage link intact.
+
+### Vite Subpath Config (`spec-bench/vite.config.js`)
+
+Add `base: '/spec-bench/'` so all JS, CSS, and font assets resolve cleanly under `https://ericarieldelapaz.tech/spec-bench/`:
+
+```js
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  base: '/spec-bench/',
+  plugins: [react()],
+})
+```
 
 ### UX Engineer Craft Notes
 - This `spec-bench` repo is your permanent home for Weeks 3 through 6—keep folder naming clean (`src/components/layout/`, `src/components/ui/`, `src/data/`, `src/hooks/`).
@@ -57,12 +74,29 @@ Transition from raw HTML files to modern component architecture—scaffold your 
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
+> Create a new empty public repo named `spec-bench` on GitHub first so it mounts at `ericarieldelapaz.tech/spec-bench`.
+
+**Option A — Local VS Code (First-Time Repo Setup):**
 ```bash
+git init
+git branch -M main
+git status
 git add .
 git commit -m "feat(v2): initialize Vite React repo and scaffold composable Spec Bench shell"
+git remote add origin https://github.com/EricArielDeLaPaz/spec-bench.git
+git push -u origin main
 ```
+
+**Option B — GitHub Codespace (Already Linked to `spec-bench`):**
+```bash
+git status
+git add .
+git commit -m "feat(v2): initialize Vite React repo and scaffold composable Spec Bench shell"
+git push
+```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours.)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 

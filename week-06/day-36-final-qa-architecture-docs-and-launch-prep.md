@@ -1,3 +1,5 @@
+> **REMINDER (Final Day 36 — Launch!):** Push final README & audit to GitHub, then tell Gemini you completed **Week 6 (All Done!)** for your LinkedIn, Portfolio, Resume & Phase 2 AI kickoff!
+
 # Final QA & Docs Day 6 — Final Design Engineer Audit, Architecture README & Phase 2 / Portfolio Prep
 
 > **Track:** Week 6 | Day 36 of 36  
@@ -36,9 +38,9 @@ Finish like a staff-level Design Engineer—run final Lighthouse & WCAG 2.2 audi
 - `spec-bench/docs/PHASE-2-AI-BACKLOG.md`
 
 ### Engineering & UX Requirements
-- [ ] Run Chrome Lighthouse (Desktop & Mobile) on your live Vercel production URL and verify Performance >= 95, Accessibility = 100, Best Practices = 100.
+- [ ] Run Chrome Lighthouse (Desktop & Mobile) on your live production URL (`ericarieldelapaz.tech/spec-bench`) and verify Performance >= 95, Accessibility = 100, Best Practices = 100.
 - [ ] Perform a complete mouse-free keyboard audit on the live deployed site across all 8 components (`Production Spec` vs. `Anti-Pattern`), Light/Dark, `200%` zoom, `Reduced Motion`, `X-Ray`, and `Copy Handoff Spec`.
-- [ ] Write a clean, minimalist `README.md` including: Problem Solved, Live App & Live Storybook badges/links, Architecture Flow Diagram (`Figma DTCG JSON -> Style Dictionary -> Tailwind v4 @theme -> Base UI + React/TS -> Storybook + Vitest/axe -> GitHub Actions + Vercel`), Key Decisions, and Local Dev commands.
+- [ ] Write a clean, minimalist `README.md` including: Problem Solved, Live App & Live Storybook badges/links, Architecture Flow Diagram (`Figma DTCG JSON -> Style Dictionary -> Tailwind v4 @theme -> Base UI + React/TS -> Storybook + Vitest/axe -> GitHub Actions CI + GitHub Pages CD`), Key Decisions, and Local Dev commands.
 - [ ] Create `docs/PHASE-2-AI-BACKLOG.md` outlining your next-step AI upgrade (e.g., Token-Constrained AI Handoff Checklist & WCAG Auditor using your real Spec Bench schema).
 - [ ] Draft your portfolio case study outline and LinkedIn launch story now that every live artifact, CI badge, and Storybook link is shipped and verifiable.
 
@@ -49,18 +51,26 @@ Finish like a staff-level Design Engineer—run final Lighthouse & WCAG 2.2 audi
 
 ## Definition of Done (Verification Checklist)
 
-- [ ] Live Vercel app scores 100 on Lighthouse Accessibility with zero console errors.
+- [ ] Live deployed app (`ericarieldelapaz.tech/spec-bench`) scores 100 on Lighthouse Accessibility with zero console errors.
 - [ ] `README.md` clearly links the live Workbench, live Storybook, and green GitHub Actions CI status badge.
 - [ ] You are ready to publish your portfolio update, resume upgrade, and LinkedIn breakdown.
 
 ---
 
-## Git Checkpoint (Final 10 Minutes)
+## Save & Push Today's Progress to GitHub (Final 10 Minutes)
 
 ```bash
+# 1. Check what changed today
+git status
+
+# 2. Stage all changes and commit
 git add .
 git commit -m "docs(launch): finalize architecture README, WCAG 2.2 audit, and Phase 2 AI backlog"
+
+# 3. Push today's progress to GitHub (works in Local VS Code & Codespaces)
+git push
 ```
+*(If using Codespaces, stop your Codespace right after `git push` so you don't burn free core-hours. Then message Gemini that you completed Week 6!)*
 
 ## Official Docs Quick-Lookup (Don't Memorize — Look It Up)
 
